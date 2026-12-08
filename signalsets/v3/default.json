@@ -246,7 +246,7 @@
   ]},
 { "hdr": "DBEF", "cmd": {"22": "2010"}, "freq": 5, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
-    {"id": "ACCORDH_HV_BATTERY_CURRENT",          "path": "Battery", "fmt": {"bix": 32,  "len": 16, "max": 327.67, "min": -327.68, "div": 100, "sign": true, "unit": "amps"    }, "name": "HV battery current"},
+    {"id": "ACCORDH_HV_BATTERY_CURRENT",          "path": "Battery", "fmt": {"bix": 32,  "len": 16, "max": 327.67, "min": -327.68, "div": 100, "sign": true, "unit": "amps"    }, "name": "HV battery current",          "suggestedMetric": "tractionBatteryCurrent"},
     {"id": "ACCORDH_DC_DC_CONVERTER_TEMPERATURE", "path": "Engine",  "fmt": {"bix": 104, "len": 16, "max": 3276.7, "min": -3276.8, "div": 10,  "sign": true, "unit": "celsius" }, "name": "DC-DC converter temperature"}
   ]},
 { "hdr": "DBEF", "cmd": {"22": "2012"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2022 },
