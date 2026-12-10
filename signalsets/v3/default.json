@@ -250,7 +250,7 @@
   "signals": [
     {"id": "ACCORDH_FLV", "path": "Fuel", "fmt": {"bix": 96, "len": 16, "max": 655, "div": 100, "unit": "liters" }, "name": "Fuel level", "suggestedMetric": "fuelTankLevel"}
   ]},
-{ "hdr": "DA60", "rax": "60", "dbg": true, "cmd": {"22": "702A"}, "freq": 30,
+{ "hdr": "DA60", "rax": "60", "cmd": {"22": "702A"}, "freq": 30, "dbgfilter": { "to": 2020, "from": 2022 },
   "signals": [
     {"id": "ACCORDH_RANGE", "path": "Fuel", "fmt": {"bix": 96, "len": 16, "max": 2000, "unit": "kilometers" }, "name": "Estimated range", "description": "Placed by position and range, not confirmed against a standard PID. Tracks the fuel level read at DA60 22 7029 in proportion in timed 2019 replies (472, 470 and 469 km beside 50.6 to 50.3 L; 463 and 460 km beside 49.6 and 49.3 L), and reads 610-625 km on the 2023. Kilometers by magnitude. Layout and readings from the Pilot."}
   ]},
